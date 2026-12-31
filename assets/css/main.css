@@ -19,7 +19,7 @@ nav{display:flex;gap:30px;font-weight:600;font-size:15.5px}nav a.active{color:#d
 .hero-badge{position:absolute;left:22px;bottom:22px;background:#fff;color:#122544;border-radius:16px;padding:16px 20px;box-shadow:0 16px 36px rgba(0,0,0,.25)}
 .hero-badge strong{display:block;font-size:17px}.hero-badge span{color:#5b6b82;font-size:13.5px}
 .brands{background:#fff;border-bottom:1px solid #e6edf5}.brand-in{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:26px 28px;flex-wrap:wrap}
-.brand-in span{font-size:40px;flex:1;text-align:center;font-weight:900;color:#93a5bc;letter-spacing:.5px}
+.brand-in span{font-size:42px;flex:1;text-align:center;font-weight:900;color:#0a1f44;letter-spacing:1px;text-transform:uppercase;font-family:Inter,sans-serif}
 .stats{background:#fff}.stats-in{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding:44px 28px}
 .stats strong{display:block;font-size:30px;color:#122544}.stats span{color:#5b6b82;font-size:14.5px}
 .sec{padding:88px 0}.sec.alt{background:#eef3f9}
